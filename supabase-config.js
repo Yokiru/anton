@@ -1,0 +1,3 @@
+// Supabase Configuration
+const SUPABASE_URL = 'https://kjnjcjhzridgmkndihtj.supabase.co';
+const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imtqbmpjamh6cmlkZ21rbmRpaHRqIiwicm9sZSI6ImFub24iLCJpYXQiOjE3NjY0NzQxMzksImV4cCI6MjA4MjA1MDEzOX0.Ct5HYsV4a3yvj5dTDUyxDe9v0HKNlijOKwu4FRS36K8';
